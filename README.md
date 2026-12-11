@@ -57,5 +57,5 @@ Core Java Development – Internship Project
 
 Developed By
 
-Pavithra P R
+Pavithra P R &
 Abinaya K
